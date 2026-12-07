@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms pangolin_scaled_shield_reentrancy_blocked
+#print axioms pangolin_scaled_shield_underpaid_rejected
+#print axioms pangolin_scaled_shield_zero_owner_rejected
+#print axioms pangolin_scaled_shield_mint_preserves_cap
+#print axioms pangolin_scaled_shield_mint_conserves_supply_diff
+end LeanVerify
